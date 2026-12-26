@@ -28,7 +28,7 @@ namespace CinemaBookingSystem.DAL
         {
             if (!optionsBuilder.IsConfigured)
             {
-                optionsBuilder.UseSqlServer(@"Server=.\SQLEXPRESS;Database=CinemaBookingSystemDB;Trusted_Connection=True;TrustServerCertificate=True;");
+                optionsBuilder.UseSqlServer(@"Server=.\SQLEXPRESS01;Database=CinemaBookingSystemDB;Trusted_Connection=True;TrustServerCertificate=True;");
             }
         }
 
