@@ -36,7 +36,7 @@ namespace CinemaBookingSystem.UI
             currentActiveBtn.BackColor = Color.FromArgb(230, 57, 70); // Đỏ
 
             // 2. Đổi tiêu đề trên Header
-            lblTitle.Text = title;
+            lblTieuDe.Text = title;
 
             // 3. Đóng Form con cũ và nhúng Form con mới vào pnlContent
             if (currentFormChild != null)

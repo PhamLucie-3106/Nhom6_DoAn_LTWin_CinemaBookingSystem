@@ -28,54 +28,59 @@
         /// </summary>
         private void InitializeComponent()
         {
-            pnlSidebar = new Panel();
+            pnlMenu = new Panel();
             btnDangXuat = new Button();
-            button10 = new Button();
-            button7 = new Button();
-            button8 = new Button();
-            button9 = new Button();
-            button4 = new Button();
-            button5 = new Button();
-            button6 = new Button();
-            label4 = new Label();
-            button3 = new Button();
+            btnNguoiDung = new Button();
+            btnKhuyenMai = new Button();
+            btnDichVu = new Button();
+            btnSuatChieu = new Button();
+            btnPhongChieu = new Button();
+            btnTheLoai = new Button();
+            btnPhim = new Button();
+            lblNhomQuanLy = new Label();
+            btnHoaDon = new Button();
             btnBanVe = new Button();
             btnThongKe = new Button();
-            label3 = new Label();
+            lblNhomNghiepVu = new Label();
             label2 = new Label();
-            label1 = new Label();
-            pnlHeader = new Panel();
+            lblBrand = new Label();
+            pnlTop = new Panel();
+            lblTieuDe = new Label();
             pnlContent = new Panel();
-            lblTitle = new Label();
-            pnlSidebar.SuspendLayout();
-            pnlHeader.SuspendLayout();
+            label1 = new Label();
+            label3 = new Label();
+            label4 = new Label();
+            pnlMenu.SuspendLayout();
+            pnlTop.SuspendLayout();
             SuspendLayout();
             // 
-            // pnlSidebar
+            // pnlMenu
             // 
-            pnlSidebar.BackColor = Color.FromArgb(20, 26, 40);
-            pnlSidebar.BorderStyle = BorderStyle.FixedSingle;
-            pnlSidebar.Controls.Add(btnDangXuat);
-            pnlSidebar.Controls.Add(button10);
-            pnlSidebar.Controls.Add(button7);
-            pnlSidebar.Controls.Add(button8);
-            pnlSidebar.Controls.Add(button9);
-            pnlSidebar.Controls.Add(button4);
-            pnlSidebar.Controls.Add(button5);
-            pnlSidebar.Controls.Add(button6);
-            pnlSidebar.Controls.Add(label4);
-            pnlSidebar.Controls.Add(button3);
-            pnlSidebar.Controls.Add(btnBanVe);
-            pnlSidebar.Controls.Add(btnThongKe);
-            pnlSidebar.Controls.Add(label3);
-            pnlSidebar.Controls.Add(label2);
-            pnlSidebar.Controls.Add(label1);
-            pnlSidebar.Dock = DockStyle.Left;
-            pnlSidebar.Location = new Point(0, 0);
-            pnlSidebar.Name = "pnlSidebar";
-            pnlSidebar.Size = new Size(220, 661);
-            pnlSidebar.TabIndex = 0;
-            pnlSidebar.Paint += panel1_Paint;
+            pnlMenu.BackColor = Color.FromArgb(20, 26, 40);
+            pnlMenu.BorderStyle = BorderStyle.FixedSingle;
+            pnlMenu.Controls.Add(label4);
+            pnlMenu.Controls.Add(label3);
+            pnlMenu.Controls.Add(btnDangXuat);
+            pnlMenu.Controls.Add(btnNguoiDung);
+            pnlMenu.Controls.Add(btnKhuyenMai);
+            pnlMenu.Controls.Add(btnDichVu);
+            pnlMenu.Controls.Add(btnSuatChieu);
+            pnlMenu.Controls.Add(btnPhongChieu);
+            pnlMenu.Controls.Add(btnTheLoai);
+            pnlMenu.Controls.Add(btnPhim);
+            pnlMenu.Controls.Add(lblNhomQuanLy);
+            pnlMenu.Controls.Add(btnHoaDon);
+            pnlMenu.Controls.Add(btnBanVe);
+            pnlMenu.Controls.Add(btnThongKe);
+            pnlMenu.Controls.Add(lblNhomNghiepVu);
+            pnlMenu.Controls.Add(label2);
+            pnlMenu.Controls.Add(lblBrand);
+            pnlMenu.Dock = DockStyle.Left;
+            pnlMenu.Location = new Point(0, 0);
+            pnlMenu.Name = "pnlMenu";
+            pnlMenu.Size = new Size(220, 721);
+            pnlMenu.TabIndex = 0;
+            pnlMenu.Paint += panel1_Paint;
             // 
             // btnDangXuat
             // 
@@ -85,161 +90,161 @@
             btnDangXuat.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             btnDangXuat.ForeColor = SystemColors.ButtonHighlight;
             btnDangXuat.ImageAlign = ContentAlignment.BottomCenter;
-            btnDangXuat.Location = new Point(40, 595);
+            btnDangXuat.Location = new Point(39, 660);
             btnDangXuat.Name = "btnDangXuat";
             btnDangXuat.Size = new Size(131, 30);
             btnDangXuat.TabIndex = 14;
             btnDangXuat.Text = "ĐĂNG XUẤT";
             btnDangXuat.UseVisualStyleBackColor = false;
             // 
-            // button10
+            // btnNguoiDung
             // 
-            button10.FlatAppearance.BorderSize = 0;
-            button10.FlatStyle = FlatStyle.Flat;
-            button10.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            button10.ForeColor = SystemColors.ButtonHighlight;
-            button10.ImageAlign = ContentAlignment.MiddleLeft;
-            button10.Location = new Point(10, 523);
-            button10.Name = "button10";
-            button10.Padding = new Padding(10, 0, 0, 0);
-            button10.Size = new Size(200, 25);
-            button10.TabIndex = 13;
-            button10.Text = "button10";
-            button10.TextAlign = ContentAlignment.MiddleLeft;
-            button10.TextImageRelation = TextImageRelation.ImageBeforeText;
-            button10.UseVisualStyleBackColor = true;
+            btnNguoiDung.FlatAppearance.BorderSize = 0;
+            btnNguoiDung.FlatStyle = FlatStyle.Flat;
+            btnNguoiDung.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnNguoiDung.ForeColor = SystemColors.ButtonHighlight;
+            btnNguoiDung.ImageAlign = ContentAlignment.MiddleLeft;
+            btnNguoiDung.Location = new Point(10, 523);
+            btnNguoiDung.Name = "btnNguoiDung";
+            btnNguoiDung.Padding = new Padding(10, 0, 0, 0);
+            btnNguoiDung.Size = new Size(200, 25);
+            btnNguoiDung.TabIndex = 13;
+            btnNguoiDung.Text = "Người Dùng";
+            btnNguoiDung.TextAlign = ContentAlignment.MiddleLeft;
+            btnNguoiDung.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnNguoiDung.UseVisualStyleBackColor = true;
             // 
-            // button7
+            // btnKhuyenMai
             // 
-            button7.FlatAppearance.BorderSize = 0;
-            button7.FlatStyle = FlatStyle.Flat;
-            button7.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            button7.ForeColor = SystemColors.ButtonHighlight;
-            button7.ImageAlign = ContentAlignment.MiddleLeft;
-            button7.Location = new Point(10, 479);
-            button7.Name = "button7";
-            button7.Padding = new Padding(10, 0, 0, 0);
-            button7.Size = new Size(200, 25);
-            button7.TabIndex = 12;
-            button7.Text = "button7";
-            button7.TextAlign = ContentAlignment.MiddleLeft;
-            button7.TextImageRelation = TextImageRelation.ImageBeforeText;
-            button7.UseVisualStyleBackColor = true;
+            btnKhuyenMai.FlatAppearance.BorderSize = 0;
+            btnKhuyenMai.FlatStyle = FlatStyle.Flat;
+            btnKhuyenMai.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnKhuyenMai.ForeColor = SystemColors.ButtonHighlight;
+            btnKhuyenMai.ImageAlign = ContentAlignment.MiddleLeft;
+            btnKhuyenMai.Location = new Point(10, 479);
+            btnKhuyenMai.Name = "btnKhuyenMai";
+            btnKhuyenMai.Padding = new Padding(10, 0, 0, 0);
+            btnKhuyenMai.Size = new Size(200, 25);
+            btnKhuyenMai.TabIndex = 12;
+            btnKhuyenMai.Text = "Khuyến Mãi";
+            btnKhuyenMai.TextAlign = ContentAlignment.MiddleLeft;
+            btnKhuyenMai.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnKhuyenMai.UseVisualStyleBackColor = true;
             // 
-            // button8
+            // btnDichVu
             // 
-            button8.FlatAppearance.BorderSize = 0;
-            button8.FlatStyle = FlatStyle.Flat;
-            button8.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            button8.ForeColor = SystemColors.ButtonHighlight;
-            button8.ImageAlign = ContentAlignment.MiddleLeft;
-            button8.Location = new Point(10, 435);
-            button8.Name = "button8";
-            button8.Padding = new Padding(10, 0, 0, 0);
-            button8.Size = new Size(200, 25);
-            button8.TabIndex = 11;
-            button8.Text = "button8";
-            button8.TextAlign = ContentAlignment.MiddleLeft;
-            button8.TextImageRelation = TextImageRelation.ImageBeforeText;
-            button8.UseVisualStyleBackColor = true;
+            btnDichVu.FlatAppearance.BorderSize = 0;
+            btnDichVu.FlatStyle = FlatStyle.Flat;
+            btnDichVu.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnDichVu.ForeColor = SystemColors.ButtonHighlight;
+            btnDichVu.ImageAlign = ContentAlignment.MiddleLeft;
+            btnDichVu.Location = new Point(10, 435);
+            btnDichVu.Name = "btnDichVu";
+            btnDichVu.Padding = new Padding(10, 0, 0, 0);
+            btnDichVu.Size = new Size(200, 25);
+            btnDichVu.TabIndex = 11;
+            btnDichVu.Text = "Dịch Vụ Bắp Nước";
+            btnDichVu.TextAlign = ContentAlignment.MiddleLeft;
+            btnDichVu.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnDichVu.UseVisualStyleBackColor = true;
             // 
-            // button9
+            // btnSuatChieu
             // 
-            button9.FlatAppearance.BorderSize = 0;
-            button9.FlatStyle = FlatStyle.Flat;
-            button9.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            button9.ForeColor = SystemColors.ButtonHighlight;
-            button9.ImageAlign = ContentAlignment.MiddleLeft;
-            button9.Location = new Point(10, 391);
-            button9.Name = "button9";
-            button9.Padding = new Padding(10, 0, 0, 0);
-            button9.Size = new Size(200, 25);
-            button9.TabIndex = 10;
-            button9.Text = "button9";
-            button9.TextAlign = ContentAlignment.MiddleLeft;
-            button9.TextImageRelation = TextImageRelation.ImageBeforeText;
-            button9.UseVisualStyleBackColor = true;
+            btnSuatChieu.FlatAppearance.BorderSize = 0;
+            btnSuatChieu.FlatStyle = FlatStyle.Flat;
+            btnSuatChieu.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnSuatChieu.ForeColor = SystemColors.ButtonHighlight;
+            btnSuatChieu.ImageAlign = ContentAlignment.MiddleLeft;
+            btnSuatChieu.Location = new Point(10, 391);
+            btnSuatChieu.Name = "btnSuatChieu";
+            btnSuatChieu.Padding = new Padding(10, 0, 0, 0);
+            btnSuatChieu.Size = new Size(200, 25);
+            btnSuatChieu.TabIndex = 10;
+            btnSuatChieu.Text = "Suất Chiếu";
+            btnSuatChieu.TextAlign = ContentAlignment.MiddleLeft;
+            btnSuatChieu.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnSuatChieu.UseVisualStyleBackColor = true;
             // 
-            // button4
+            // btnPhongChieu
             // 
-            button4.FlatAppearance.BorderSize = 0;
-            button4.FlatStyle = FlatStyle.Flat;
-            button4.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            button4.ForeColor = SystemColors.ButtonHighlight;
-            button4.ImageAlign = ContentAlignment.MiddleLeft;
-            button4.Location = new Point(10, 347);
-            button4.Name = "button4";
-            button4.Padding = new Padding(10, 0, 0, 0);
-            button4.Size = new Size(200, 25);
-            button4.TabIndex = 9;
-            button4.Text = "button4";
-            button4.TextAlign = ContentAlignment.MiddleLeft;
-            button4.TextImageRelation = TextImageRelation.ImageBeforeText;
-            button4.UseVisualStyleBackColor = true;
+            btnPhongChieu.FlatAppearance.BorderSize = 0;
+            btnPhongChieu.FlatStyle = FlatStyle.Flat;
+            btnPhongChieu.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnPhongChieu.ForeColor = SystemColors.ButtonHighlight;
+            btnPhongChieu.ImageAlign = ContentAlignment.MiddleLeft;
+            btnPhongChieu.Location = new Point(10, 347);
+            btnPhongChieu.Name = "btnPhongChieu";
+            btnPhongChieu.Padding = new Padding(10, 0, 0, 0);
+            btnPhongChieu.Size = new Size(200, 25);
+            btnPhongChieu.TabIndex = 9;
+            btnPhongChieu.Text = "Phòng Chiếu";
+            btnPhongChieu.TextAlign = ContentAlignment.MiddleLeft;
+            btnPhongChieu.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnPhongChieu.UseVisualStyleBackColor = true;
             // 
-            // button5
+            // btnTheLoai
             // 
-            button5.FlatAppearance.BorderSize = 0;
-            button5.FlatStyle = FlatStyle.Flat;
-            button5.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            button5.ForeColor = SystemColors.ButtonHighlight;
-            button5.ImageAlign = ContentAlignment.MiddleLeft;
-            button5.Location = new Point(10, 303);
-            button5.Name = "button5";
-            button5.Padding = new Padding(10, 0, 0, 0);
-            button5.Size = new Size(200, 25);
-            button5.TabIndex = 8;
-            button5.Text = "button5";
-            button5.TextAlign = ContentAlignment.MiddleLeft;
-            button5.TextImageRelation = TextImageRelation.ImageBeforeText;
-            button5.UseVisualStyleBackColor = true;
+            btnTheLoai.FlatAppearance.BorderSize = 0;
+            btnTheLoai.FlatStyle = FlatStyle.Flat;
+            btnTheLoai.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnTheLoai.ForeColor = SystemColors.ButtonHighlight;
+            btnTheLoai.ImageAlign = ContentAlignment.MiddleLeft;
+            btnTheLoai.Location = new Point(10, 303);
+            btnTheLoai.Name = "btnTheLoai";
+            btnTheLoai.Padding = new Padding(10, 0, 0, 0);
+            btnTheLoai.Size = new Size(200, 25);
+            btnTheLoai.TabIndex = 8;
+            btnTheLoai.Text = "Thể Loại Phim";
+            btnTheLoai.TextAlign = ContentAlignment.MiddleLeft;
+            btnTheLoai.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnTheLoai.UseVisualStyleBackColor = true;
             // 
-            // button6
+            // btnPhim
             // 
-            button6.FlatAppearance.BorderSize = 0;
-            button6.FlatStyle = FlatStyle.Flat;
-            button6.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            button6.ForeColor = SystemColors.ButtonHighlight;
-            button6.ImageAlign = ContentAlignment.MiddleLeft;
-            button6.Location = new Point(10, 259);
-            button6.Name = "button6";
-            button6.Padding = new Padding(10, 0, 0, 0);
-            button6.Size = new Size(200, 25);
-            button6.TabIndex = 7;
-            button6.Text = "button6";
-            button6.TextAlign = ContentAlignment.MiddleLeft;
-            button6.TextImageRelation = TextImageRelation.ImageBeforeText;
-            button6.UseVisualStyleBackColor = true;
+            btnPhim.FlatAppearance.BorderSize = 0;
+            btnPhim.FlatStyle = FlatStyle.Flat;
+            btnPhim.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnPhim.ForeColor = SystemColors.ButtonHighlight;
+            btnPhim.ImageAlign = ContentAlignment.MiddleLeft;
+            btnPhim.Location = new Point(10, 259);
+            btnPhim.Name = "btnPhim";
+            btnPhim.Padding = new Padding(10, 0, 0, 0);
+            btnPhim.Size = new Size(200, 25);
+            btnPhim.TabIndex = 7;
+            btnPhim.Text = "Quản Lý Phim";
+            btnPhim.TextAlign = ContentAlignment.MiddleLeft;
+            btnPhim.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnPhim.UseVisualStyleBackColor = true;
             // 
-            // label4
+            // lblNhomQuanLy
             // 
-            label4.AutoSize = true;
-            label4.FlatStyle = FlatStyle.Flat;
-            label4.Font = new Font("Segoe UI", 8F);
-            label4.ForeColor = SystemColors.ControlDarkDark;
-            label4.Location = new Point(12, 236);
-            label4.Name = "label4";
-            label4.Size = new Size(47, 13);
-            label4.TabIndex = 6;
-            label4.Text = "Quản Lý";
+            lblNhomQuanLy.AutoSize = true;
+            lblNhomQuanLy.FlatStyle = FlatStyle.Flat;
+            lblNhomQuanLy.Font = new Font("Segoe UI", 8F);
+            lblNhomQuanLy.ForeColor = SystemColors.ControlDarkDark;
+            lblNhomQuanLy.Location = new Point(12, 236);
+            lblNhomQuanLy.Name = "lblNhomQuanLy";
+            lblNhomQuanLy.Size = new Size(47, 13);
+            lblNhomQuanLy.TabIndex = 6;
+            lblNhomQuanLy.Text = "Quản Lý";
             // 
-            // button3
+            // btnHoaDon
             // 
-            button3.FlatAppearance.BorderSize = 0;
-            button3.FlatStyle = FlatStyle.Flat;
-            button3.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            button3.ForeColor = SystemColors.ButtonHighlight;
-            button3.ImageAlign = ContentAlignment.MiddleLeft;
-            button3.Location = new Point(10, 181);
-            button3.Margin = new Padding(10);
-            button3.Name = "button3";
-            button3.Padding = new Padding(10, 0, 0, 0);
-            button3.Size = new Size(200, 25);
-            button3.TabIndex = 5;
-            button3.Text = "button3";
-            button3.TextAlign = ContentAlignment.MiddleLeft;
-            button3.TextImageRelation = TextImageRelation.ImageBeforeText;
-            button3.UseVisualStyleBackColor = true;
+            btnHoaDon.FlatAppearance.BorderSize = 0;
+            btnHoaDon.FlatStyle = FlatStyle.Flat;
+            btnHoaDon.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnHoaDon.ForeColor = SystemColors.ButtonHighlight;
+            btnHoaDon.ImageAlign = ContentAlignment.MiddleLeft;
+            btnHoaDon.Location = new Point(10, 181);
+            btnHoaDon.Margin = new Padding(10);
+            btnHoaDon.Name = "btnHoaDon";
+            btnHoaDon.Padding = new Padding(10, 0, 0, 0);
+            btnHoaDon.Size = new Size(200, 25);
+            btnHoaDon.TabIndex = 5;
+            btnHoaDon.Text = "Hóa Đơn";
+            btnHoaDon.TextAlign = ContentAlignment.MiddleLeft;
+            btnHoaDon.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnHoaDon.UseVisualStyleBackColor = true;
             // 
             // btnBanVe
             // 
@@ -247,14 +252,14 @@
             btnBanVe.FlatStyle = FlatStyle.Flat;
             btnBanVe.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             btnBanVe.ForeColor = SystemColors.ButtonHighlight;
-            btnBanVe.ImageAlign = ContentAlignment.MiddleLeft;
+            btnBanVe.ImageAlign = ContentAlignment.TopLeft;
             btnBanVe.Location = new Point(10, 144);
             btnBanVe.Margin = new Padding(10);
             btnBanVe.Name = "btnBanVe";
             btnBanVe.Padding = new Padding(10, 0, 0, 0);
             btnBanVe.Size = new Size(200, 25);
             btnBanVe.TabIndex = 4;
-            btnBanVe.Text = "Đặt vé";
+            btnBanVe.Text = "Bán vé / Đặt vé";
             btnBanVe.TextAlign = ContentAlignment.MiddleLeft;
             btnBanVe.TextImageRelation = TextImageRelation.ImageBeforeText;
             btnBanVe.UseVisualStyleBackColor = true;
@@ -265,29 +270,30 @@
             btnThongKe.FlatStyle = FlatStyle.Flat;
             btnThongKe.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             btnThongKe.ForeColor = SystemColors.ButtonHighlight;
-            btnThongKe.ImageAlign = ContentAlignment.MiddleLeft;
+            btnThongKe.ImageAlign = ContentAlignment.TopLeft;
             btnThongKe.Location = new Point(10, 107);
             btnThongKe.Margin = new Padding(10);
             btnThongKe.Name = "btnThongKe";
             btnThongKe.Padding = new Padding(10, 0, 0, 0);
             btnThongKe.Size = new Size(200, 25);
             btnThongKe.TabIndex = 3;
-            btnThongKe.Text = "Thống Kê";
+            btnThongKe.TabStop = false;
+            btnThongKe.Text = "Thống kê";
             btnThongKe.TextAlign = ContentAlignment.MiddleLeft;
             btnThongKe.TextImageRelation = TextImageRelation.ImageBeforeText;
             btnThongKe.UseVisualStyleBackColor = true;
             // 
-            // label3
+            // lblNhomNghiepVu
             // 
-            label3.AutoSize = true;
-            label3.FlatStyle = FlatStyle.Flat;
-            label3.Font = new Font("Segoe UI", 8F);
-            label3.ForeColor = SystemColors.ControlDarkDark;
-            label3.Location = new Point(12, 84);
-            label3.Name = "label3";
-            label3.Size = new Size(62, 13);
-            label3.TabIndex = 2;
-            label3.Text = "Nghiệp Vụ";
+            lblNhomNghiepVu.AutoSize = true;
+            lblNhomNghiepVu.FlatStyle = FlatStyle.Flat;
+            lblNhomNghiepVu.Font = new Font("Segoe UI", 8F);
+            lblNhomNghiepVu.ForeColor = SystemColors.ControlDarkDark;
+            lblNhomNghiepVu.Location = new Point(12, 84);
+            lblNhomNghiepVu.Name = "lblNhomNghiepVu";
+            lblNhomNghiepVu.Size = new Size(62, 13);
+            lblNhomNghiepVu.TabIndex = 2;
+            lblNhomNghiepVu.Text = "Nghiệp Vụ";
             // 
             // label2
             // 
@@ -301,27 +307,41 @@
             label2.TabIndex = 1;
             label2.Text = "Quản lý đặt vé xem phim";
             // 
-            // label1
+            // lblBrand
             // 
-            label1.AutoSize = true;
-            label1.FlatStyle = FlatStyle.Flat;
-            label1.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
-            label1.ForeColor = Color.Red;
-            label1.Location = new Point(55, 9);
-            label1.Name = "label1";
-            label1.Size = new Size(131, 30);
-            label1.TabIndex = 0;
-            label1.Text = "CINEMATIC";
+            lblBrand.FlatStyle = FlatStyle.Flat;
+            lblBrand.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
+            lblBrand.ForeColor = Color.FromArgb(229, 57, 70);
+            lblBrand.Image = Properties.Resources.cinema_popcorn_icon_icons1;
+            lblBrand.ImageAlign = ContentAlignment.MiddleLeft;
+            lblBrand.Location = new Point(12, 9);
+            lblBrand.Name = "lblBrand";
+            lblBrand.Size = new Size(198, 30);
+            lblBrand.TabIndex = 0;
+            lblBrand.Text = "CINEMATIC";
+            lblBrand.TextAlign = ContentAlignment.TopCenter;
             // 
-            // pnlHeader
+            // pnlTop
             // 
-            pnlHeader.BorderStyle = BorderStyle.FixedSingle;
-            pnlHeader.Controls.Add(lblTitle);
-            pnlHeader.Dock = DockStyle.Top;
-            pnlHeader.Location = new Point(220, 0);
-            pnlHeader.Name = "pnlHeader";
-            pnlHeader.Size = new Size(964, 60);
-            pnlHeader.TabIndex = 1;
+            pnlTop.BorderStyle = BorderStyle.FixedSingle;
+            pnlTop.Controls.Add(label1);
+            pnlTop.Controls.Add(lblTieuDe);
+            pnlTop.Dock = DockStyle.Top;
+            pnlTop.Location = new Point(220, 0);
+            pnlTop.Name = "pnlTop";
+            pnlTop.Size = new Size(1044, 60);
+            pnlTop.TabIndex = 1;
+            // 
+            // lblTieuDe
+            // 
+            lblTieuDe.FlatStyle = FlatStyle.Flat;
+            lblTieuDe.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
+            lblTieuDe.ForeColor = Color.FromArgb(20, 26, 40);
+            lblTieuDe.Location = new Point(18, 9);
+            lblTieuDe.Name = "lblTieuDe";
+            lblTieuDe.Size = new Size(254, 30);
+            lblTieuDe.TabIndex = 15;
+            lblTieuDe.Text = "Thống Kê Doanh Thu";
             // 
             // pnlContent
             // 
@@ -329,57 +349,79 @@
             pnlContent.Dock = DockStyle.Fill;
             pnlContent.Location = new Point(220, 60);
             pnlContent.Name = "pnlContent";
-            pnlContent.Size = new Size(964, 601);
+            pnlContent.Size = new Size(1044, 661);
             pnlContent.TabIndex = 2;
             // 
-            // lblTitle
+            // label1
             // 
-            lblTitle.FlatStyle = FlatStyle.Flat;
-            lblTitle.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
-            lblTitle.ForeColor = Color.FromArgb(20, 26, 40);
-            lblTitle.Location = new Point(18, 9);
-            lblTitle.Name = "lblTitle";
-            lblTitle.Size = new Size(254, 30);
-            lblTitle.TabIndex = 15;
-            lblTitle.Text = "Thống Kê Doanh Thu";
+            label1.FlatStyle = FlatStyle.Flat;
+            label1.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
+            label1.Location = new Point(680, 16);
+            label1.Name = "label1";
+            label1.Size = new Size(344, 26);
+            label1.TabIndex = 16;
+            label1.Text = "Quản trị viên";
+            // 
+            // label3
+            // 
+            label3.ForeColor = Color.FromArgb(229, 57, 70);
+            label3.Location = new Point(12, 619);
+            label3.Name = "label3";
+            label3.Size = new Size(198, 23);
+            label3.TabIndex = 15;
+            label3.Text = "______________________________________";
+            // 
+            // label4
+            // 
+            label4.ForeColor = Color.FromArgb(229, 57, 70);
+            label4.Location = new Point(10, 60);
+            label4.Name = "label4";
+            label4.Size = new Size(198, 23);
+            label4.TabIndex = 16;
+            label4.Text = "______________________________________";
             // 
             // frmMain
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1184, 661);
+            BackColor = Color.FromArgb(244, 246, 250);
+            ClientSize = new Size(1264, 721);
             Controls.Add(pnlContent);
-            Controls.Add(pnlHeader);
-            Controls.Add(pnlSidebar);
+            Controls.Add(pnlTop);
+            Controls.Add(pnlMenu);
+            MinimumSize = new Size(1100, 660);
             Name = "frmMain";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Cinematic — Quản lý Hệ Thống Đặt Vé Xem Phim";
-            pnlSidebar.ResumeLayout(false);
-            pnlSidebar.PerformLayout();
-            pnlHeader.ResumeLayout(false);
+            Text = "\"CinemaBookingSystem — Quản Lý Đặt Vé Xem Phim\" ";
+            pnlMenu.ResumeLayout(false);
+            pnlMenu.PerformLayout();
+            pnlTop.ResumeLayout(false);
             ResumeLayout(false);
         }
 
         #endregion
 
-        private Panel pnlSidebar;
-        private Panel pnlHeader;
+        private Panel pnlMenu;
+        private Panel pnlTop;
         private Panel pnlContent;
-        private Label label1;
+        private Label lblBrand;
         private Label label2;
-        private Button button3;
+        private Button btnHoaDon;
         private Button btnBanVe;
         private Button btnThongKe;
-        private Label label3;
-        private Label label4;
-        private Button button10;
-        private Button button7;
-        private Button button8;
-        private Button button9;
-        private Button button4;
-        private Button button5;
-        private Button button6;
+        private Label lblNhomNghiepVu;
+        private Label lblNhomQuanLy;
+        private Button btnNguoiDung;
+        private Button btnKhuyenMai;
+        private Button btnDichVu;
+        private Button btnSuatChieu;
+        private Button btnPhongChieu;
+        private Button btnTheLoai;
+        private Button btnPhim;
         private Button btnDangXuat;
-        private Label lblTitle;
+        private Label lblTieuDe;
+        private Label label1;
+        private Label label4;
+        private Label label3;
     }
 }
