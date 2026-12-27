@@ -61,6 +61,36 @@ namespace CinemaBookingSystem.DAL
                 .WithMany()
                 .HasForeignKey(v => v.HoaDonId)
                 .OnDelete(DeleteBehavior.Restrict);
+
+
+
+
+
+
+    modelBuilder.Entity<NguoiDung>().HasData(
+    new NguoiDung
+    {
+        NguoiDungId = 1,
+        TenDangNhap = "admin",
+        MatKhauHash = "HASH_ADMIN",
+        HoTen = "Nguyen Van A",
+        Email = "admin@gmail.com",
+        SoDienThoai = "0901234567",
+        VaiTroId = 1,
+        TrangThai = true
+    },
+    new NguoiDung
+    {
+        NguoiDungId = 2,
+        TenDangNhap = "nhanvien",
+        MatKhauHash = "HASH_NHANVIEN",
+        HoTen = "Tran Thi B",
+        Email = "nhanvien@gmail.com",
+        SoDienThoai = "0912345678",
+        VaiTroId = 2,
+        TrangThai = true
+    }
+);
         }
     }
 }

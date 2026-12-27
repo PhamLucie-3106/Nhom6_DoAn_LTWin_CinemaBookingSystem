@@ -221,6 +221,30 @@ namespace CinemaBookingSystem.DAL.Migrations
                     b.HasIndex("VaiTroId");
 
                     b.ToTable("NguoiDung");
+
+                    b.HasData(
+                        new
+                        {
+                            NguoiDungId = 1,
+                            Email = "admin@gmail.com",
+                            HoTen = "Nguyen Van A",
+                            MatKhauHash = "HASH_ADMIN",
+                            SoDienThoai = "0901234567",
+                            TenDangNhap = "admin",
+                            TrangThai = true,
+                            VaiTroId = 1
+                        },
+                        new
+                        {
+                            NguoiDungId = 2,
+                            Email = "nhanvien@gmail.com",
+                            HoTen = "Tran Thi B",
+                            MatKhauHash = "HASH_NHANVIEN",
+                            SoDienThoai = "0912345678",
+                            TenDangNhap = "nhanvien",
+                            TrangThai = true,
+                            VaiTroId = 2
+                        });
                 });
 
             modelBuilder.Entity("CinemaBookingSystem.DAL.Models.Phim", b =>
