@@ -59,5 +59,45 @@ namespace CinemaBookingSystem.UI.Properties {
                 resourceCulture = value;
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap cinema_popcorn_icon_icons_com_66128 {
+            get {
+                object obj = ResourceManager.GetObject("cinema_popcorn_icon-icons.com_66128", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap cinema_popcorn_icon_icons1 {
+            get {
+                object obj = ResourceManager.GetObject("cinema_popcorn_icon-icons1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap ticket_icon_icons_com_66130 {
+            get {
+                object obj = ResourceManager.GetObject("ticket_icon-icons.com_66130", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap ticket_icon_icons1 {
+            get {
+                object obj = ResourceManager.GetObject("ticket_icon-icons1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
     }
 }
