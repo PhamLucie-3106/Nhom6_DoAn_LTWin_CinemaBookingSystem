@@ -500,6 +500,8 @@
         private Label lblTodayTitle;
         private Label lblTodayValue;
         private Panel cardTotal;
+        private Label lblTotalValue;
+        private Label lblTotalTitle;
         private Label lblTotalTilte;
         private Panel barTotal;
         private Panel cardTickets;
@@ -509,6 +511,7 @@
         private Label label4;
         private Label lblMoviesValue;
         private Panel cardMovies;
+        private Label lblMoviesTitle;
         private Panel barMovies;
         private TableLayoutPanel tlpBody;
         private Panel panel1;

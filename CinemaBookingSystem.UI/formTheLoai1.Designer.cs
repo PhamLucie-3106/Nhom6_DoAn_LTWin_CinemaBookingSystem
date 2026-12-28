@@ -273,6 +273,7 @@
         private Label label4;
         private Label label3;
         private Label lblMa;
+        private Label lblTen;
         private Label lblFormTitle;
         private Panel pnlCenter;
         private DataGridView dgvTheLoai;
