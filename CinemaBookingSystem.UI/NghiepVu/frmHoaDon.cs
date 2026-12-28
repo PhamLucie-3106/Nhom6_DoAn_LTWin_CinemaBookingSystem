@@ -8,13 +8,18 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace CinemaBookingSystem.UI
+namespace CinemaBookingSystem.UI.NghiepVu
 {
-    public partial class frmThongKe : Form
+    public partial class frmHoaDon : Form
     {
-        public frmThongKe()
+        public frmHoaDon()
         {
             InitializeComponent();
+        }
+
+        private void frmHoaDon_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
