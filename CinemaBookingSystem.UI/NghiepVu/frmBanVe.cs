@@ -16,5 +16,7 @@ namespace CinemaBookingSystem.UI
         {
             InitializeComponent();
         }
+
+       
     }
 }
